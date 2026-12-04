@@ -33,7 +33,7 @@ html_theme_options = {
         {
             "name": "ewoks",
             "url": "https://ewoks.readthedocs.io/en/stable",
-            "icon": "https://gitlab.esrf.fr/workflow/ewoksadmin/ewoksdoc/-/raw/main/logos/ewoks_for_sphinx_theme.svg",
+            "icon": "https://ewoks.esrf.fr/ewoks-logo.svg",
             "type": "url",
         },
     ],
